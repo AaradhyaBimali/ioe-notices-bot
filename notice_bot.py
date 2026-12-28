@@ -30,9 +30,10 @@ for link, title in reversed(list(notices.items())):
     if link in seen:
         continue
     if not first_run:   # first run only records, so the channel isn't flooded
+        is_result = title.lower().startswith("result") or "नतिजा" in title
         r = requests.post(WEBHOOK, timeout=30, json={
-            "content": f"@everyone 📢 **{title[:300]}**\n{link}",
-            "allowed_mentions": {"parse": ["everyone"]},
+            "content": f"{'@everyone ' if is_result else ''}📢 **{title[:300]}**\n{link}",
+            "allowed_mentions": {"parse": ["everyone"] if is_result else []},
         })
         r.raise_for_status()
         time.sleep(2)
