@@ -16,7 +16,7 @@ A small GitHub Actions bot that watches Institute of Engineering (IOE), Tribhuva
 | File | Purpose |
 |---|---|
 | [`notice_bot.py`](notice_bot.py) | Scrapes both notice pages, compares against `seen.json`, and posts new notices to the Discord webhook |
-| [`.github/workflows/notices.yml`](.github/workflows/notices.yml) | Scheduled workflow (`*/30 * * * *` UTC) with `workflow_dispatch` for manual runs |
+| [`.github/workflows/notices.yml`](.github/workflows/notices.yml) | Scheduled workflow (`17,47 * * * *` UTC) with `workflow_dispatch` for manual runs |
 | [`seen.json`](seen.json) | List of notice URLs already recorded |
 
 ## Setup
