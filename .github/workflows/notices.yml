@@ -1,7 +1,7 @@
 name: Check notices
 on:
   schedule:
-    - cron: "* * * * *"   # TEMP diagnostic
+    - cron: "*/5 * * * *"   # TEMP diagnostic
   workflow_dispatch:
 permissions:
   contents: write
