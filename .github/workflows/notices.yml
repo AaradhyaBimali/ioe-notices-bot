@@ -1,7 +1,7 @@
 name: Check notices
 on:
   schedule:
-    - cron: "17,47 * * * *"   # every 30 minutes, off-peak minutes
+    - cron: "* * * * *"   # TEMP diagnostic
   workflow_dispatch:
 permissions:
   contents: write
