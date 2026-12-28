@@ -31,8 +31,8 @@ for link, title in reversed(list(notices.items())):
         continue
     if not first_run:   # first run only records, so the channel isn't flooded
         r = requests.post(WEBHOOK, timeout=30, json={
-            "content": f"📢 **{title[:300]}**\n{link}",
-            "allowed_mentions": {"parse": []},
+            "content": f"@everyone 📢 **{title[:300]}**\n{link}",
+            "allowed_mentions": {"parse": ["everyone"]},
         })
         r.raise_for_status()
         time.sleep(2)
