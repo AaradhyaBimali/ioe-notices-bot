@@ -1,7 +1,7 @@
 name: Check notices
 on:
   schedule:
-    - cron: "17 * * * *"   # hourly
+    - cron: "*/30 * * * *"   # every 30 minutes
   workflow_dispatch:
 permissions:
   contents: write
